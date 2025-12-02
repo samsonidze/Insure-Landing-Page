@@ -1,0 +1,512 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "DM Serif Display";
+  z-index: -15;
+}
+.main {
+  z-index: -15;
+}
+
+/* header */
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 25px 0px;
+  background-color: white;
+}
+
+.header img {
+  width: 150px;
+}
+
+.header nav {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.header nav ul {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.header nav ul a {
+  text-decoration: none;
+  color: #837d87;
+  font-size: 1.1rem;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+.header nav ul li {
+  display: flex;
+  align-items: center;
+}
+
+.header nav ul .plans-btn {
+  padding: 10px 20px;
+  background-color: transparent;
+  font-size: 17px;
+  border: 1px solid black;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.header nav ul .plans-btn:hover {
+  background: #2d2640;
+  color: white;
+}
+
+.header nav .close {
+  width: 50px;
+  height: 50px;
+  margin: auto;
+  cursor: pointer;
+  display: none;
+}
+
+.header nav .hamburger {
+  width: 50px;
+  height: 50px;
+  margin: auto;
+  cursor: pointer;
+  display: none;
+}
+.header nav .show {
+  display: block;
+}
+
+/* main body */
+
+.humanizing {
+  background-color: hsl(256, 26%, 20%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  position: relative;
+  height: 650px;
+}
+
+.humanizing .text-area h1 {
+  color: white;
+  font-size: 72px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  animation-name: fromLeft;
+  animation-duration: 1s;
+  opacity: 1;
+}
+
+.humanizing .text-area h1::before {
+  content: "";
+  width: 200px;
+  height: 1px;
+  background-color: white;
+  position: absolute;
+  top: -30%;
+  left: 0;
+}
+
+.humanizing .text-area p {
+  max-width: 550px;
+  color: white;
+  margin: 40px 0;
+  animation-name: fromLeft;
+
+  animation-duration: 1s;
+  opacity: 1;
+}
+
+@keyframes fromLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+}
+
+.humanizing .placeholder {
+  width: 550px;
+  height: 650px;
+}
+
+.humanizing .main-img {
+  position: absolute;
+  right: 15%;
+  bottom: -20%;
+  width: 560px;
+  animation-name: fromBottom;
+
+  animation-duration: 1s;
+  opacity: 1;
+}
+
+@keyframes fromBottom {
+  from {
+    transform: translateY(200px);
+    opacity: 0;
+  }
+}
+
+.humanizing .text-area .view-plans {
+  padding: 15px 25px;
+  background-color: transparent;
+  font-size: 18px;
+  border: 1px solid white;
+  transition: 0.5s;
+  color: white;
+  cursor: pointer;
+  animation-name: fromLeft;
+
+  animation-duration: 1s;
+  opacity: 1;
+}
+
+.humanizing .text-area .view-plans:hover {
+  background: white;
+  color: black;
+}
+
+.humanizing .top-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.humanizing .bottom-left {
+  position: absolute;
+  bottom: -45%;
+  left: 0;
+}
+
+/* different */
+
+.different {
+  margin-top: 350px;
+  padding: 0 200px;
+}
+
+.different h1 {
+  font-size: 5rem;
+  letter-spacing: -1px;
+  position: relative;
+  margin-bottom: 100px;
+}
+
+.different h1::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 1px;
+  background-color: black;
+  top: -40%;
+}
+
+.different .features {
+  display: flex;
+  margin-bottom: 100px;
+  gap: 20px;
+}
+
+.different .features h2 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: -0.39px;
+  margin: 15px 0 20px 0;
+}
+
+.different .features p {
+  color: grey;
+  font-size: 18px;
+  font-weight: 100;
+}
+
+.different .more {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: hsl(256, 26%, 20%);
+  padding: 50px;
+  background-image: url(images/bg-pattern-how-we-work-desktop.svg);
+  background-repeat: no-repeat;
+  background-position: 100%;
+  margin-bottom: 150px;
+}
+
+.different .more p {
+  font-size: 3.5em;
+  font-weight: bold;
+  unicode-bidi: isolate;
+  color: white;
+}
+
+.different .more button {
+  padding: 15px 25px;
+  background-color: transparent;
+  font-size: 18px;
+  border: 1px solid white;
+  transition: 0.5s;
+  color: white;
+  cursor: pointer;
+}
+
+.different .more button:hover {
+  background: white;
+  color: black;
+}
+
+/* footer */
+
+footer {
+  background-color: hsl(0, 0%, 98%);
+  padding: 100px 250px;
+  position: relative;
+  z-index: -5;
+}
+footer .pattern {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+}
+
+footer .top-side {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 40px 0;
+  border-bottom: 1px solid grey;
+  margin-bottom: 40px;
+}
+
+footer .top-side .icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+footer .top-side .icons img {
+  cursor: pointer;
+}
+
+footer .footer-div {
+  display: flex;
+  align-items: center;
+  gap: 200px;
+}
+
+footer .footer-div h3 {
+  color: grey;
+  font-weight: 100;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+footer .footer-div p {
+  letter-spacing: 2px;
+  margin: 5px 0;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+/* mobile nav */
+
+.main {
+  position: relative;
+}
+.mobile-nav {
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+  background-color: hsl(270, 9%, 17%);
+  height: 0vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: max-height 0.4s ease, opacity 0.4s ease, transform 0.4s ease;
+}
+.mobile-nav.active {
+  height: 75vh;
+  opacity: 1;
+  transform: translateY(0);
+}
+.mobile-nav-ul {
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  flex-direction: column;
+  list-style: none;
+  gap: 40px;
+  text-align: center;
+}
+
+.mobile-nav ul a {
+  text-decoration: none;
+  color: #837d87;
+  font-size: 2.5rem;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.mobile-nav ul .plans-btn {
+  padding: 10px 20px;
+  background-color: transparent;
+  font-size: 17px;
+  border: 1px solid white;
+  color: white;
+  transition: 0.5s;
+  cursor: pointer;
+}
+
+.mobile-nav ul .plans-btn:hover {
+  background: #2d2640;
+  color: white;
+}
+
+@media (max-width: 1400px) {
+  .humanizing .main-img {
+    position: static;
+
+    width: 560px;
+    height: 100%;
+  }
+  .humanizing .placeholder {
+    display: none;
+  }
+  footer .footer-div {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+  }
+  footer {
+    padding: 100px 100px;
+  }
+  .different {
+    padding: 0 100px;
+  }
+}
+
+@media (max-width: 802px) {
+  .header {
+    justify-content: space-between;
+    padding: 25px;
+  }
+  .header nav ul {
+    display: none;
+  }
+  .header nav .hamburger {
+    display: block;
+  }
+  .humanizing .main-img {
+    position: static;
+
+    height: 70%;
+  }
+  .humanizing .text-area h1 {
+    font-size: 40px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+  }
+  .humanizing .top-right {
+    display: none;
+  }
+  .humanizing .bottom-left {
+    display: none;
+  }
+  .humanizing .text-area p {
+    max-width: 90%;
+    color: white;
+    margin: 40px 0;
+  }
+  .humanizing .text-area {
+    padding: 20px;
+  }
+
+  .different {
+    margin-top: 200px;
+    padding: 0 50px;
+  }
+
+  .different h1 {
+    font-size: 4rem;
+    margin-bottom: 60px;
+  }
+  .different .more p {
+    font-size: 2.5em;
+    font-weight: bold;
+    unicode-bidi: isolate;
+    color: white;
+  }
+  footer .footer-div {
+    gap: 50px;
+  }
+  footer {
+    padding: 100px 50px;
+  }
+}
+
+@media (max-width: 650px) {
+  .humanizing {
+    flex-direction: column-reverse;
+    height: auto;
+    text-align: center;
+  }
+  .humanizing .main-img {
+    height: 655px;
+    width: 100%;
+  }
+  .different .features {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .different h1 {
+    position: relative;
+    margin-bottom: 100px;
+    text-align: center;
+  }
+  .different h1::before {
+    top: -40%;
+    left: 30%;
+  }
+  .different .more {
+    background-position: 100%;
+    margin-bottom: 150px;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    background-size: cover;
+  }
+
+  footer .top-side {
+    padding: 0 0 40px 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+  footer {
+    padding: 20px;
+    position: relative;
+    z-index: -5;
+  }
+  footer .footer-div {
+    flex-direction: column;
+  }
+}
